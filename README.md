@@ -224,6 +224,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@Jerry-Jinfeng-Guo](https://github.com/Jerry-Jinfeng-Guo/)
 * [@TonyXiang8787](https://github.com/TonyXiang8787/)
 * [@figueroa1395](https://github.com/figueroa1395/)
 * [@mgovers](https://github.com/mgovers/)
