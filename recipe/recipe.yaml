@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   feedstock_name: power-grid-model
-  version: "1.13.242"
+  version: "1.13.246"
 
 recipe:
   name: power-grid-model
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/PowerGridModel/${{ feedstock_name }}/archive/v${{ version }}.tar.gz
-  sha256: 37d2c081dab21b9bb3c7bd4c25aa1edbd2b25b337edab104310dbff6ac277c85
+  sha256: d4e8b249ac71264b9dc468fd7f4a3620888ace730f63e2573a70d4948f66c7bc
 
 build:
   number: 0
