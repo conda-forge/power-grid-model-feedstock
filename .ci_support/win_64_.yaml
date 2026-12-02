@@ -7,7 +7,7 @@ channel_targets:
 cxx_compiler:
 - vs2026
 cxx_compiler_version:
-- '2022'
+- '2026'
 libboost_devel:
 - '1.88'
 msgpack_cxx:
