@@ -5,7 +5,9 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- vs2026
+- vs
+cxx_compiler_version:
+- '2026'
 libboost_devel:
 - '1.88'
 msgpack_cxx:
