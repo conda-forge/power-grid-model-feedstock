@@ -11,7 +11,7 @@ cxx_compiler_version:
 libboost_devel:
 - '1.88'
 msgpack_cxx:
-- '7'
+- '9'
 python_impl:
 - cpython
 python_min:
